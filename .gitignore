@@ -1,0 +1,43 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+*.tfstate.*.backup
+terraform.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# 환경 변수 / 시크릿
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*-credentials.json
+kubeconfig
+kubeconfig.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 에디터
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 로그
+*.log
+!.claude/apply.log
+
+# Docker
+docker-compose.override.yml
+
+# Claude Code 로컬 설정 (개인 권한 설정 — 커밋 불필요)
+.claude/settings.local.json
